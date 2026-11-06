@@ -20,9 +20,13 @@ Mānoa Happenings is a event aggregation application designed for the UH Mānoa 
 
 ## Mockup page ideas
 Landing Page: A standard homepage introducing the application. It prioritizes appearances with pictures and a short explanation about the website and then displaying buttons that take the user to other parts of the website such as their profile and a list of every event.
+
 Event Page: A page with a complete list of every event in the database. Filters for events based on major, date, and other variables would exist to narrow down all the events to only ones that are relevant to the user.
+
 User Dashboard: Shows events that the user has tagged themselves as particularly interesting. This data is saved to their account. The user dashboard would also include two tabs showing events that they created and upcoming events that they are participating in.
+
 Event Details: Each event would be clickable to expand and display more details about the event. The event thumbnail would only show a picture and a brief description, and the event details will show more specific information to the event.
+
 Create Event: This page would be within the user dashboard and require the user to be logged in to access. This page would show a template to the user to create an event post that would then be displayed on the Events Page. Events would be able to be deleted from this page as well once they are completed.
 
 ## Use case ideas
