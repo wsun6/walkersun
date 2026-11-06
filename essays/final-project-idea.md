@@ -12,6 +12,8 @@ labels:
 
 Authors: Kenneth Chun, Brian Joseph, Caden Sato, Walker Sun
 
+# Idea 1
+
 ## Overview
 The University of Hawai‘i at Mānoa hosts numerous events weekly, including club meetings, academic workshops, guest lectures, cultural events, and research projects. Currently, information regarding these events is distributed across multiple departmental websites, social media pages, email lists, and physical bulletin boards.
 
@@ -40,3 +42,40 @@ Use Case 3 (Unified Feed Aggregation): The system processes a mixed database of 
 Allow the user to add their email to their account to let the website send email reminders about what events are upcoming or new events that include their interested tags.
 
 Send invites to users when a new event is created. Such as when a club starts a new event, all members are notified through the website to let them know the relevant details.
+
+# Idea 2
+
+## Overview
+The Problem
+Students at UH Mānoa often have a hard time finding reliable study materials for their specific classes. General note-sharing websites are full of ads, require paid subscriptions, or contain notes that do not match what our local professors actually teach. 
+
+The Solution
+NoteShare Mānoa is a simple, free website built specifically for UH students. Users must register with a valid @hawaii.edu email address. This keeps the site safe and focused on our campus. Students can upload, search, and rate class notes, study guides, and project examples. The site organizes all materials by course number, semester, and professor name so students can find exactly what they need.
+
+## Mockup Page Ideas
+Home Page: A clean page built with Bootstrap 5 that explains what the site does. It features a large button to "Sign in with UH Email".
+
+Course Search Page: A page with a search bar and filters. Users can type in a class (like "ICS 314") and filter the results by semester or professor. The results show a list of available notes with their average user rating.
+
+Note Viewing Page: A page where users can read or download a specific document. On the side, there are buttons to upvote or downvote the note, leave a comment, and save it to their personal account.
+
+User Profile Page: A page that shows the notes a student has uploaded, the notes they have saved, and the classes they are currently taking.
+
+## Use Case Ideas
+
+Catching Up on Missed Work: Alex misses a week of ICS 314. Alex logs in, searches for "ICS 314", filters by the current semester, and downloads the highest-rated notes to see what was covered in class.
+
+Sharing Helpful Materials: Maria does well on her MATH 241 midterm. She uploads her study guide as a PDF, tags it with the correct professor's name, and earns points when other students find it helpful and upvote it.
+
+Personalized Experience ("Special Sauce"): John logs into the site. Because he previously selected "ICS 314" and "MATH 241" as his current classes in his profile settings, the home page automatically shows him new notes uploaded for those specific classes. The site changes based on his individual saved data.
+
+## Beyond the Basics
+If we have extra time, we plan to add these features:
+
+Searchable Handwritten Notes: Use a tool to read text from images of handwritten notes so users can search for specific words inside them.
+
+Upload Rewards: A simple points system that gives users a higher rank or a badge when their uploaded notes receive many upvotes, encouraging people to share good materials.
+
+Collaborative Study Guides: Allow multiple students to edit a single text document together before finals week.
+
+Accessibility Tools: Add a button to read text notes out loud for students who prefer listening or have visual difficulties.
