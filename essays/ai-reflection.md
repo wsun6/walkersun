@@ -3,7 +3,7 @@ layout: essay
 type: essay
 title: "Reflection on AI"
 # All dates must be YYYY-MM-DD format!
-date: 2026-12/15
+date: 2026-12-15
 published: true
 labels:
   - AI
