@@ -2,6 +2,7 @@
 layout: project
 type: project
 title: "UH Class Notes"
+image: img/vacay/Screenshot 2026-12-18 211117.png
 date: 2026-12-18
 published: true
 labels:
